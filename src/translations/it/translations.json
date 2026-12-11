@@ -25,6 +25,8 @@
 		"formTitle": "Compila la richiesta con le informazioni necessarie",
 		"formDescription": "La creazione di una RTP permette di inviare una richiesta di pagamento direttamente al destinatario, in sostituzione dell’avviso cartaceo o digitale.",
 		"documentationButton": "Dubbi? Vai alla documentazione",
+		"statusUpdateButton": "Status Update",
+		"statusUpdateCancelButton": "Status Update Cancel",
 		"payeeSectionTitle": "Ente Creditore",
 		"payerSectionTitle": "Destinatario",
 		"paymentNoticeSectionTitle": "Dati avviso di pagamento",
@@ -96,6 +98,37 @@
 	"CancelRtp": {
 		"error": "Errore durante la cancellazione della richiesta di pagamento"
 	},
+	"StatusUpdatePage": {
+		"statusUpdate": {
+			"title": "Status Update",
+			"description": "Richiedi l'aggiornamento dello stato di una richiesta di pagamento (SRTP)",
+			"submitButton": "Invia Status Update v4.0"
+		},
+		"statusUpdateCancel": {
+			"title": "Status Update Cancel",
+			"description": "Richiedi l'aggiornamento dello stato di una richiesta di cancellazione (SRTP)",
+			"submitButton": "Invia Status Update Cancel v4.0",
+			"cancelRequiredNotice": "Prima di inviare la Status Update Cancel è necessario aver inviato una richiesta di cancellazione per lo stesso Resource ID.",
+			"stepTitle": "2. Invia Status Update Cancel"
+		},
+		"cancelStep": {
+			"title": "1. Invia richiesta di cancellazione (opzionale)",
+			"description": "Se non hai ancora cancellato la richiesta, puoi inviare qui la cancellazione e poi proseguire con la Status Update Cancel.",
+			"modtButton": "Cancella MODT v4.0",
+			"paidButton": "Cancella PAID v4.0",
+			"success": "Richiesta di cancellazione {{reason}} inviata con successo. Ora puoi inviare la Status Update Cancel."
+		},
+		"epcNotice": "Funzionalità disponibile solo per EPC 4.0",
+		"resourceIdLabel": "Resource ID",
+		"backButton": "Torna alla creazione",
+		"error": "Errore durante l'invio della richiesta di status update",
+		"validation": {
+			"resourceId": {
+				"required": "Il Resource ID è obbligatorio",
+				"uuid": "Il Resource ID deve essere un UUID valido"
+			}
+		}
+	},
 	"KO": {
 		"default": {
 			"title": "Qualcosa è andato storto",
@@ -128,18 +161,36 @@
 			"cancelModtButtonV4": "Cancella MODT v4.0",
 			"cancelPaidButtonV3": "Cancella PAID v3.2",
 			"cancelPaidButtonV4": "Cancella PAID v4.0",
+			"statusUpdateButtonV4": "Status Update v4.0",
 			"button": "Crea nuova richiesta"
 		},
 		"deleted": {
 			"title": "La richiesta di cancellazione è stata inviata con successo ",
 			"body": "",
 			"button": "Crea nuova richiesta",
-			"deleteButton": ""
+			"deleteButton": "",
+			"statusUpdateCancelButtonV4": "Status Update Cancel v4.0"
+		},
+		"statusUpdated": {
+			"title": "La richiesta di Status Update è stata inviata con successo!",
+			"body": "",
+			"button": "Crea nuova richiesta",
+			"deleteButton": "",
+			"reason": "Reason code: {{reason}}",
+			"noReason": "Nessun reason code restituito"
+		},
+		"statusUpdateCancelled": {
+			"title": "La richiesta di Status Update Cancel è stata inviata con successo!",
+			"body": "",
+			"button": "Crea nuova richiesta",
+			"deleteButton": "",
+			"reason": "Reason code: {{reason}}",
+			"noReason": "Nessun reason code restituito"
 		}
 	},
 	"Footer": {
 		"companyLinkAriaLabel": "PagoPA SPA",
-		"legalInfo": "<b>PagoPA S.p.A.</b> - Società per azioni con socio unico - Capitale sociale di euro 1,000,000 interamente versato - Sede legale in Roma, Piazza Colonna 370, <br /> CAP 00187 - N. di iscrizione a Registro Imprese di Roma, CF e P.IVA 15376371009",
+		"legalInfo": "<b>PagoPA S.p.A.</b> - Società per azioni - Capitale sociale di euro 1,000,000 i.v. - Sede legale in Roma, Piazza Colonna 370, <br /> CAP 00187 - Sede operativa in Roma, Via Sardegna 38, CAP 00187 - N. di iscrizione a Registro Imprese di Roma, CF e P.IVA 15376371009",
 		"postLoginLinks": {
 			"privacyPolicy": {
 				"label": "Informativa Privacy",
