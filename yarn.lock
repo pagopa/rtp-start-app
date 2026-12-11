@@ -3960,6 +3960,8 @@ use-sync-external-store@^1.4.0:
 
 uuid@^11.0.5:
   version "11.1.1"
+  resolved "https://registry.npmjs.org/uuid/-/uuid-11.1.1.tgz"
+  integrity sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==
 
 vite-node@3.0.4:
   version "3.0.4"
