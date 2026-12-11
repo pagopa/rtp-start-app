@@ -37,11 +37,11 @@ describe('useToken', () => {
     });
 
     // Mock localStorage
-    global.Storage.prototype.setItem = vi.fn((key, value) => {
+    globalThis.Storage.prototype.setItem = vi.fn((key, value) => {
       localStorageMock[key] = value;
     });
-    global.Storage.prototype.getItem = vi.fn((key) => localStorageMock[key] || null);
-    global.Storage.prototype.clear = vi.fn(() => {
+    globalThis.Storage.prototype.getItem = vi.fn((key) => localStorageMock[key] || null);
+    globalThis.Storage.prototype.clear = vi.fn(() => {
       localStorageMock = {};
     });
   });
