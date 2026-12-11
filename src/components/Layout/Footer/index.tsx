@@ -12,11 +12,10 @@ export const Footer = () => {
       companyLink={{ ariaLabel: t('Footer.companyLinkAriaLabel') }}
       legalInfo={
         <>
-          <b>PagoPA S.p.A.</b> - Società per azioni con socio unico - Capitale
-          sociale di euro 1,000,000 interamente versato - Sede legale in Roma,
-          Piazza Colonna 370, <br />
-          CAP 00187 - N. di iscrizione a Registro Imprese di Roma, CF e P.IVA
-          15376371009
+          <b>PagoPA S.p.A.</b> - Società per azioni - Capitale sociale di euro
+          1,000,000 i.v. - Sede legale in Roma, Piazza Colonna 370, <br />
+          CAP 00187 - Sede operativa in Roma, Via Sardegna 38, CAP 00187 - N. di
+          iscrizione a Registro Imprese di Roma, CF e P.IVA 15376371009
         </>
       }
       postLoginLinks={[
